@@ -10,4 +10,7 @@ First start with [github](https://github.com/) **here**  and create repository f
 ## 3.  Development Framework  USE MENN framework
 -M MongoDB use at database  
 *E Express.js use at web app framework 
+-N Next.js use at frontend 
+*N Node.js use at environment 
 ## 4.  Software Tools and Library
+Software Tools use Visual Studio for edit
