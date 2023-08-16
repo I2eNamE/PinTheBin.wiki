@@ -2,8 +2,9 @@
 
 
 # Tool for this project
-## 1. Source Code Control           github
-First start with https://github.com/
+## 1. Source Code Control           GitHub
+First start with https://github.com/  and create repository for project.
+
 
 2.  Cloud for App Deployment
 3.  Development Framework
