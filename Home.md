@@ -13,4 +13,4 @@ First start with [github](https://github.com/) **here**  and create repository f
 * N Next.js use at frontend  first need to have node.js and run command `npx create-next-app@latest`
 * N Node.js use at environment if you is windows user can go to [node.js](https://nodejs.org/en) to download installer or [here](https://nodejs.org/en/download) to see all download option
 ## 4.  Software Tools and Library 
-Software Tools use Visual Studio for edit postman use to test API
+Software Tools use [visual studio code](https://code.visualstudio.com/) for edit [postman](https://www.postman.com/) use to test API
