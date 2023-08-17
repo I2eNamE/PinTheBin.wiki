@@ -12,3 +12,9 @@ Express.js, commonly referred to as Express, is a popular and minimalist web app
 2. Initialize a new Node.js project: `npm init -y`
 3. install Express.js `npm install express`
 4. Create an index.js file in your project directory and add the following code:
+
+5. now it complete and run with command `node index.js`
+
+
+
+
