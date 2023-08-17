@@ -10,7 +10,7 @@ First start with [github](https://github.com/) **here**  and create repository f
 ## 3.  Development Framework  USE MENN framework
 * M MongoDB use at database  
 * E Express.js use at web app framework first need to have node.js then create project with command `npm init` in terminal install express.js with command `npm install express.js` to install to project
-* N Next.js use at frontend  
-* N Node.js use at environment 
-## 4.  Software Tools and Library
+* N Next.js use at frontend  first need to have node.js and run command `npx create-next-app@latest`
+* N Node.js use at environment if you is windows user can go to [node.js](https://nodejs.org/en) to download installer or [here] (https://nodejs.org/en/download) to see all download option
+## 4.  Software Tools and Library 
 Software Tools use Visual Studio for edit postman use to test API
