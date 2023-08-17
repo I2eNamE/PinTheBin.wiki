@@ -1,4 +1,4 @@
-# Welcome to the pinTheBin Wiki!
+# Welcome to the PinTheBin Wiki!
 
 ## Table of Content
 1. [Source Code Control](https://github.com/I2eNamE/pinTheBin/wiki/01-%E2%80%90-Source-Code-Control) Getting started with GitHub and create a repository for the project.
