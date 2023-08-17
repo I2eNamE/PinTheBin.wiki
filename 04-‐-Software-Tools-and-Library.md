@@ -5,3 +5,5 @@ For writing code. you can download from [here](https://code.visualstudio.com/)
 For test API and checking response. you can download from [here](https://www.postman.com/)  
 # 3. Web browser 
 You can use any browser of your choice.
+# 4. Discord
+For communicate and co-work with teammate 
