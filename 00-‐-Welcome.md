@@ -1,6 +1,6 @@
 # Welcome to the PinTheBin Wiki!
 
-## Table of Content
+## Table of Contents
 1. [Source Code Control](https://github.com/I2eNamE/pinTheBin/wiki/01-%E2%80%90-Source-Code-Control) Getting started with GitHub and create a repository for the project.
 
 2. [Cloud for App Deployment](https://github.com/I2eNamE/pinTheBin/wiki/02-%E2%80%90-Cloud-for-App-Deployment)
