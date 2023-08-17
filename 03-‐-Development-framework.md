@@ -31,7 +31,7 @@ app.listen(port, () => {
 });
 ```
 
-5. now it completes and run with command `node index.js`
+5. Now it completes and run with command `node index.js`
 
 ***
 
