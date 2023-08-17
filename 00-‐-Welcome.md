@@ -7,7 +7,7 @@
 
 3. [Development Framework](https://github.com/I2eNamE/pinTheBin/wiki/03-%E2%80%90-Development-Framework) by **MENN** framework
 * **M**ongoDB use at database
-* **E**xpress.js use at web app framework first need to have node.js then create project with command `npm init` in terminal install express.js with command `npm install express.js` to install to project
+* **E**xpress.js use at web app framework first need to have node.js then create project with command `npm init` in terminal install express.js with command `npm install express` to install to project
 * **N**ext.js use at frontend  first need to have node.js and run command `npx create-next-app@latest`
 * **N**ode.js use at environment if you is windows user can go to [Node.js](https://nodejs.org/en) to download installer or [here](https://nodejs.org/en/download) to see all download option
 
