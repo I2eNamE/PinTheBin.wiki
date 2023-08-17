@@ -11,3 +11,4 @@ Express.js, commonly referred to as Express, is a popular and minimalist web app
 1. Create a new directory for your project and navigate to it in your terminal.
 2. Initialize a new Node.js project: `npm init -y`
 3. install Express.js `npm install express`
+4. Create an index.js file in your project directory and add the following code:
