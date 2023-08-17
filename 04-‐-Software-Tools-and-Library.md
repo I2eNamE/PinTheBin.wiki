@@ -6,4 +6,4 @@ For test API and checking response. you can download from [here](https://www.pos
 # 3. Web browser 
 You can use any browser of your choice.
 # 4. Discord
-For communicate and co-work with teammate 
+For communicate and co-work with teammate download [here](https://discord.com/)
