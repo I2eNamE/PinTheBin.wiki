@@ -1,13 +1,19 @@
 # Development framework using S E N N 
-## SQL Server<img src="https://github.com/I2eNamE/PinTheBin/assets/66838025/47f4dc82-dd61-49ff-8364-7a07883e5d87" height="30">
+## SQL Server
 
 MySQL Server is an open-source relational database management system (RDBMS) that is one of the most popular and widely used database platforms in the world. It is known for its reliability, performance, and ease of use, making it a preferred choice for many applications and websites. Here's a brief introduction to MySQL Server
 
 ### Getting Started
-To start using MongoDB, you can download and install the MongoDB Community Edition from the official website [MongoDB](https://www.mongodb.com/try/download/community). You can also explore various tutorials and documentation available on the MongoDB website to learn more about its features and capabilities.
+Starting a SQL Server in Microsoft Azure typically involves deploying a SQL Server instance in a virtual machine (VM) or using a managed database service like Azure SQL Database. Here are the basic steps to get started with SQL Server in Azure:
 
-Remember that MongoDB is just one component of the development framework you're setting up. Integrating it with Express.js, Next.js, and Node.js will enable you to build powerful and modern web applications.
+Sign in to Azure:
 
+If you don't have an Azure account, you need to create one. Visit the Microsoft Azure portal (https://portal.azure.com/) and sign in.
+Create a Virtual Machine (VM) for SQL Server (for self-managed SQL Server):
+
+In the Azure portal, click "Create a resource" and search for "SQL Server."
+Select the "SQL Server on Virtual Machines" option and follow the steps to create a VM.
+During the VM creation process, choose the SQL Server edition you want to install (e.g., SQL Server 2019), specify authentication settings, and configure network settings.
 ***
 
 ## E Express.js <img src="https://github.com/I2eNamE/PinTheBin/assets/66838025/95e622a3-4050-4ee3-8952-b6e1c2f9e69b" height="30">
