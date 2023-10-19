@@ -1,7 +1,7 @@
-# Development framework using M E N N 
-## M MongoDB<img src="https://github.com/I2eNamE/PinTheBin/assets/66838025/47f4dc82-dd61-49ff-8364-7a07883e5d87" height="30">
+# Development framework using S E N N 
+## SQL Server<img src="https://github.com/I2eNamE/PinTheBin/assets/66838025/47f4dc82-dd61-49ff-8364-7a07883e5d87" height="30">
 
-MongoDB is a popular, open-source, NoSQL database management system that provides a flexible and scalable way to store and manage data. Unlike traditional relational databases, MongoDB uses a document-oriented data model, which means it stores data in flexible, JSON-like documents instead of rigid, pre-defined tables with fixed schemas.
+MySQL Server is an open-source relational database management system (RDBMS) that is one of the most popular and widely used database platforms in the world. It is known for its reliability, performance, and ease of use, making it a preferred choice for many applications and websites. Here's a brief introduction to MySQL Server
 
 ### Getting Started
 To start using MongoDB, you can download and install the MongoDB Community Edition from the official website [MongoDB](https://www.mongodb.com/try/download/community). You can also explore various tutorials and documentation available on the MongoDB website to learn more about its features and capabilities.
